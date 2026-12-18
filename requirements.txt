@@ -1,0 +1,6 @@
+feedparser
+requests
+markdown
+google-genai
+pydantic
+python-dotenv

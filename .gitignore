@@ -1,0 +1,27 @@
+# --- Geheimnisse: NIE hochladen ---
+.env
+
+# --- Python-Umgebung und Cache ---
+venv/
+__pycache__/
+*.pyc
+
+# --- Laufzeitdaten des Agenten ---
+gesehen.json
+log.txt
+
+# --- Erzeugte Berichte (enthalten Zusammenfassungen fremder Artikel) ---
+# Alle Markdown-Dateien ausschließen, außer README und Evaluationsergebnis
+*.md
+!README.md
+!evaluation/ergebnis_runde*.md
+
+# --- Evaluationsdaten (enthalten Titel und Kurztexte fremder Artikel) ---
+evaluation/*.csv
+evaluation/*.numbers
+
+# --- macOS / Editor / Sonstiges ---
+.DS_Store
+*.numbers
+*.zip
+.vscode/
